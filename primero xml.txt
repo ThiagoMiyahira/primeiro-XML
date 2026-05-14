@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<nota fiscal>
+	<numero>213456</numero>
+	<data_pedido>14/05/2026</data_pedido>
+	<nome>Thiago Miyahira </cliente>
+	<itens> 
+		<item ordem="1">
+		<produto>Produto 1 </produto>
+		<quantidade>1</quantidade>
+		<valor>R$ 100,00</valor>
+	</itens>
+		<itens> 
+		<item ordem="2">
+		<produto>Produto 2 </produto>
+		<quantidade>2</quantidade>
+		<valor>R$ 50,00</valor>
+	</itens>
+		<itens> 
+		<item ordem="3">
+		<produto>Produto 3 </produto>
+		<quantidade>3</quantidade>
+		<valor>R$ 5,00</valor>
+	</itens>
+</nota fiscal>
